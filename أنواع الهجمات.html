@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أنواع الهجمات السيبرانية</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="a.css">
+    <style>
+        :root {
+            --main-bg: #0a0e17;
+            --card-bg: rgba(255, 255, 255, 0.05);
+            --accent-blue: #00d2ff;
+            --accent-purple: #9200ff;
+            --text-color: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Tajawal', sans-serif;
+        }
+
+        body {
+            background: radial-gradient(circle at center, #1a1f2c 0%, #0a0e17 100%);
+            color: var(--text-color);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            overflow-x: hidden;
+        }
+
+        body::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 150%;
+            background: url('https://www.transparenttextures.com/patterns/carbon-fibre.png');
+            opacity: 0.2;
+            z-index: -1;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            background: linear-gradient(to left, var(--accent-blue), var(--accent-purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 10px;
+        }
+
+        .container {
+           
+    display: flex;
+     flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center; 
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+            width: 90%;
+            max-width: 1100px;
+   
+        }
+
+        .card {
+            width: 250px;
+            background: var(--card-bg);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 40px 20px;
+            text-align: center;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+
+        }
+
+        .card:hover {
+            transform: translateY(-15px);
+            background: rgba(255, 255, 255, 0.1);
+            border-color: var(--accent-blue);
+            box-shadow: 0 10px 30px rgba(0, 210, 255, 0.2);
+        }
+
+        .card i {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            background: linear-gradient(45deg, var(--accent-blue), var(--accent-purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .card h3 {
+            font-size: 1.6rem;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: #a0aec0;
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+
+        /* خط سفلي جمالي لكل بطاقة */
+        .card::after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 4px;
+            background: linear-gradient(to right, var(--accent-blue), var(--accent-purple));
+            transition: width 0.4s;
+        }
+
+        .card:hover::after {
+            width: 100%;
+        }
+
+        footer {
+            margin-top: 60px;
+            color: #718096;
+            font-size: 0.8rem;
+        }
+        a {
+            text-decoration: none;
+            color: #e8ecf1;
+        } 
+        footer{
+            text-align: center;
+            display: inline-block;
+        }
+        
+       
+    </style>
+          <link rel="icon" type="image" href="5999240298384526264_121.jpg">
+
+</head>
+<body>
+
+    
+
+
+    <header>
+        <h1> أنواع الهجمات السيبرانيه</h1>
+        <p>اختر القسم الذي تود استكشافه</p>
+    </header>
+
+    <div class="container">
+        <div class="card">
+                        <i class="fas fa-crosshairs"></i>
+
+            <h3> Social Engineering Attacks | هجمات الهندسة الاجتماعية
+            </h3>
+            <p>      هي اسلوب يستخدمه المهاجمون لخداع الاشخاص للحصول على معلومات حساسة
+            
+              </p>
+              <br>
+              <a href="هجمات الهندسة الاجتماعية.html" class="btn">دخول</a>
+        </div>
+
+        <div class="card">
+            <i class="fas fa-cogs"></i>
+            <h3>Network Attacks | هجمات الشبكات</h3>
+        <p>  هي محاولات يقوم بها المهاجمون لاختراق أو تعطيل الشبكات
+            <br><br><br><br><br><br>
+ </p>   
+            <a href="Network Attacks  هجمات الشبكات .html" class="btn">دخول</a> 
+        </div>
+
+        <div class="card">
+            <i class="fas fa-user-secret"></i>
+
+            <h3>Application & Web Attacks | هجمات التطبيقات والمواقع</h3>
+            <p>تستهدف تطبيقات الويب أو المواقع من اخلال استغلال ثغرات برمجيه أو أخطاء في التصميم
+
+</p>      
+            <br>    
+        <a href="Application & Web Attacks هجمات التطبيقات والمواقع.html" class="btn">دخول</a>
+        </div>
+
+        <div class="card">
+            <i class="fas fa-shield-alt"></i>
+            <h3> Password Attacks | هجمات كلمات المرور</h3>
+            <p>تهدف الى اختراق حسابات المستخدمين من خلال الحصول على كلمات المرور أو تخمينها
+                
+</p>
+            <br><br><br>
+        <a href="password Attacks  هجمات كلمات المرور.html" class="btn">دخول</a>
+        </div>
+                   
+
+        <div class="card">
+             <i class="fas fa-shield-alt"></i>
+            <h3> تحقق من فهمك</h3>
+            <p> لتعزيز ما سبق قراته</p>
+                <br><br><br><br>
+            <a href="Questions.html" class="btn">دخول</a>
+    </div>
+
+    <div class="card">
+             <i class="fas fa-shield-alt"></i>
+             <h3>لوحة متابعة الهجمات السيبرانية</h3>
+            <p>مثال على هجمات سيبرانيه لعام 2025</p>
+            <a href="dashbord.html" class="btn">دخول</a>
+    </div>
+    
+    </div>
+<br>
+<a href="index.html" class="btn"> العودة</a>    
+<br>
+
+</body>
+</html>

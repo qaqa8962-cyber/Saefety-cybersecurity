@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> 
+        هجمات الهندسةالاجتماعية
+</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="a.css">
+    <style>
+        :root {
+            --main-bg: #0a0e17;
+            --card-bg: rgba(255, 255, 255, 0.05);
+            --accent-blue: #00d2ff;
+            --accent-purple: #9200ff;
+            --text-color: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Tajawal', sans-serif;
+        }
+
+        body {
+            background: radial-gradient(circle at center, #1a1f2c 0%, #0a0e17 100%);
+            color: var(--text-color);
+            min-height: 100vh;
+           display: flex;
+ flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            overflow-x: hidden;
+
+        }
+        h3{
+            text-align: center;
+        }
+        p{
+            text-align: center;
+        }
+
+        /* تأثير الخلفية المتحركة */
+        body::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: url('https://www.transparenttextures.com/patterns/carbon-fibre.png');
+            opacity: 0.2;
+            z-index: -1;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            background: linear-gradient(to left, var(--accent-blue), var(--accent-purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 10px;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: row; /* صف البطاقات بجانب بعضها */
+    flex-wrap: wrap; /* السماح بالنزول لسطر جديد إذا ضاقت الشاشة */
+    justify-content: center; /* توسيط البطاقات في المنتصف */
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+            width: 90%;
+            max-width: 1100px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 40px 20px;
+            text-align: center;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card:hover {
+            transform: translateY(-15px);
+            background: rgba(255, 255, 255, 0.1);
+            border-color: var(--accent-blue);
+            box-shadow: 0 10px 30px rgba(0, 210, 255, 0.2);
+        }
+
+        .card i {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            background: linear-gradient(45deg, var(--accent-blue), var(--accent-purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .card h3 {
+            font-size: 1.6rem;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: #a0aec0;
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+
+        /* خط سفلي جمالي لكل بطاقة */
+        .card::after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 4px;
+            background: linear-gradient(to right, var(--accent-blue), var(--accent-purple));
+            transition: width 0.4s;
+        }
+
+        .card:hover::after {
+            width: 100%;
+        }
+
+        footer {
+            margin-top: 60px;
+            color: #718096;
+            font-size: 0.8rem;
+        }
+    </style>
+
+      <link rel="icon" type="image" href="5999240298384526264_121.jpg">
+</head>
+<body>
+
+      <h3>  Social Engineering Attacks | هجمات الهندسة الاجتماعية </h3>
+
+      <br>
+    
+      <br>
+        <p> 
+            &nbsp;
+  الهندسة الاجتماعية (Social Engineering Attacks) هي أسلوب يستخدمه المهاجمون لخداع الأشخاص للحصول على معلومات حساسة،
+  
+&nbsp;أمثلة على الهجمات الشائعة
+ <br>
+مثل كلمات المرور أو بيانات الحساب البنكي، بدلاً من اختراق الأجهزة مباشرة.&nbsp;
+<br>
+<br>
+<br>
+&nbsp;أمثلة على الهجمات الشائعة
+يعتمد هذا النوع من الهجمات على الثقة أو الغفلة البشرية، لذلك من المهم أن تكون حذرًا دائمًا عند التعامل مع الروابط، الرسائل أو المكالمات غير المألوفة.
+<br>
+<br>
+<lu>
+
+      &nbsp;  <li>
+ &nbsp;التصيد (Phishing): رسائل أو روابط مزيفة تبدو حقيقية لسرقة معلوماتك</li>
+         <li>&nbsp; انتحال الشخصية (Pretexting): المهاجم يتظاهر بأنه شخص موثوق ليطلب معلوماتك. </li>   
+        <li>    &nbsp;    الطُعم (Baiting): ملفات أو عروض مغرية لكنها ضارة.</li>
+ <li>&nbsp;التسلل (Tailgating): دخول غير مصرح به للأماكن عن طريق اتباع شخص موثوق.</li>
+ <li>&nbsp; برامج التخويف (Scareware): رسائل تخويف تطلب منك تحميل برامج وهمية.</li>
+
+ </ul>
+
+ <br>
+ <br>
+ <ol>
+.نصائح للحماية:
+<br> 
+ 1. تحقق من مصادر الرسائل والروابط دائمًا.
+ <br>
+ 2. لا تشارك معلوماتك الشخصية أو كلمات المرور مع أي شخص مجهول.
+ <br>
+ 3. استخدم التحقق بخطوتين (2FA) لحماية حساباتك.
+ <br>
+ 4. كن حذرًا من العروض المغرية جدًا أو الملفات الغريبة.</p>
+ </li>
+</ol>
+
+<br>
+<a href="أنواع الهجمات.html" class="btn">انهاء</a>
+<br>
+</body>
+</html>

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الامان</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="a.css">
+    <style>
+:root {
+            --main-bg: #0a0e17;
+            --card-bg: rgba(255, 255, 255, 0.05);
+            --accent-blue: #00d2ff;
+            --accent-purple: #9200ff;
+            --text-color: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Tajawal', sans-serif;
+        }
+
+        body {
+            background: radial-gradient(circle at center, #1a1f2c 0%, #0a0e17 100%);
+            color: var(--text-color);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            overflow-x: hidden;
+            font-size: 30px;
+ 
+           
+
+        }
+
+        input{
+            width: 240px;
+            height: 30px;
+        }
+
+        button{
+            width: 150px;
+            height: 40px;
+        }
+
+        /* تأثير الخلفية المتحركة */
+        body::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: url('https://www.transparenttextures.com/patterns/carbon-fibre.png');
+            opacity: 0.2;
+            z-index: -1;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        header h1{
+            font-size: 2.5rem;
+            background: linear-gradient(to left, var(--accent-blue), var(--accent-purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 10px;
+        }
+
+        
+        .card {
+            background: var(--card-bg);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 40px 20px;
+            text-align: center;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card:hover {
+            transform: translateY(-15px);
+            background: rgba(255, 255, 255, 0.1);
+            border-color: var(--accent-blue);
+            box-shadow: 0 10px 30px rgba(0, 210, 255, 0.2);
+        }
+
+        .card i {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            background: linear-gradient(45deg, var(--accent-blue), var(--accent-purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .card h3 {
+            font-size: 1.6rem;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: #a0aec0;
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+
+       
+
+        .card:hover::after {
+            width: 100%;
+        }
+
+ 
+
+    </style>
+          <link rel="icon" type="image" href="5999240298384526264_121.jpg">
+
+</head>
+<body>
+
+
+    <!-- فحص كلمة المرور -->
+     <br>
+     <br>
+        <div class="row mt-5">
+            <div class="col-md-12">
+                <h3>فحص قوة كلمة المرور</h3>
+                <input type="password" id="password" class="form-control" placeholder="أدخل كلمة المرور" />
+                <button class="btn btn-primary mt-2" onclick="checkPassword()">تحقق من القوة</button>
+                <p id="strength" class="mt-2"></p>
+            </div>
+        </div>
+
+        <!-- فحص الرابط -->
+
+        <div class="row mt-5">
+            <div class="col-md-12">
+                 <h3>فحص صحة الرابط</h3>
+                <input type="text" id="urlInput" class="form-control" placeholder="أدخل الرابط" />
+                <button class="btn btn-primary mt-2" onclick="checkURL()">تحقق من الرابط</button>
+                <p id="urlResult" class="mt-2"></p>
+         </div>
+    </div>
+
+
+
+     <script>
+
+   
+
+
+
+
+
+
+
+
+
+
+
+        // دالة فحص كلمة المرور
+        function checkPassword() {
+            let password = document.getElementById("password").value;
+            let strength = document.getElementById("strength");
+            if (password.length >= 8 && /[A-Z]/.test(password) && /[0-9]/.test(password)) {
+                strength.textContent = "كلمة المرور قوية";
+                strength.style.color = "green";
+            } else if (password.length >= 6) {
+                strength.textContent = "كلمة المرور متوسطة";
+                strength.style.color = "orange";
+            } else {
+                strength.textContent = "كلمة المرور ضعيفة";
+                strength.style.color = "red";
+            }
+
+
+        }
+
+        function checkURL() {
+    const url = document.getElementById("urlInput").value;
+    const result = document.getElementById("urlResult");
+
+    // Regex للتحقق من صحة الرابط
+    const pattern = /^(https?:\/\/)?([a-zA-Z0-9-]+\.)+[a-zA-Z]{2,}(\/.*)?$/;
+
+    if (pattern.test(url)) {
+        result.textContent = "الرابط صحيح ✔️";
+        result.style.color = "green";
+    } else {
+        result.textContent = "الرابط غير صالح ❌";
+        result.style.color = "red";
+    }
+}
+    </script>
+    <br>
+    <a href="index.html" class="btn"> العودة</a>    
+
+
+</body>
+</html>

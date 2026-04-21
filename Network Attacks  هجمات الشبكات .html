@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> هجمات الشبكات</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="a.css">
+    
+    <style>
+        :root {
+            --main-bg: #0a0e17;
+            --card-bg: rgba(255, 255, 255, 0.05);
+            --accent-blue: #00d2ff;
+            --accent-purple: #9200ff;
+            --text-color: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Tajawal', sans-serif;
+        }
+
+        body {
+            background: radial-gradient(circle at center, #1a1f2c 0%, #0a0e17 100%);
+            color: var(--text-color);
+            min-height: 100vh;
+           display: flex;
+ flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            overflow-x: hidden;
+
+        }
+        h3{
+            text-align: center;
+        }
+        p{
+            text-align: center;
+        }
+
+        /* تأثير الخلفية المتحركة */
+        body::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 120%;
+            background: url('https://www.transparenttextures.com/patterns/carbon-fibre.png');
+            opacity: 0.2;
+            z-index: -1;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            background: linear-gradient(to left, var(--accent-blue), var(--accent-purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 10px;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: row; /* صف البطاقات بجانب بعضها */
+    flex-wrap: wrap; /* السماح بالنزول لسطر جديد إذا ضاقت الشاشة */
+    justify-content: center; /* توسيط البطاقات في المنتصف */
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+            width: 90%;
+            max-width: 1100px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 40px 20px;
+            text-align: center;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card:hover {
+            transform: translateY(-15px);
+            background: rgba(255, 255, 255, 0.1);
+            border-color: var(--accent-blue);
+            box-shadow: 0 10px 30px rgba(0, 210, 255, 0.2);
+        }
+
+        .card i {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            background: linear-gradient(45deg, var(--accent-blue), var(--accent-purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .card h3 {
+            font-size: 1.6rem;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: #a0aec0;
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+
+        /* خط سفلي جمالي لكل بطاقة */
+        .card::after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 4px;
+            background: linear-gradient(to right, var(--accent-blue), var(--accent-purple));
+            transition: width 0.4s;
+        }
+
+        .card:hover::after {
+            width: 100%;
+        }
+
+        footer {
+            margin-top: 60px;
+            color: #718096;
+            font-size: 0.8rem;
+        }
+    </style>
+          <link rel="icon" type="image" href="5999240298384526264_121.jpg">
+
+</head>
+<body>
+
+    
+    </ul>
+   </header>
+   <br><br>
+   <h3>
+ Network Attacks | 🌐هجمات الشبكات  </h3>
+<p>
+<br>
+
+هجمات الشبكات هي محاولات يقوم بها المهاجمون لاختراق أو تعطيل الشبكات بهدف الوصول إلى البيانات أو التحكم في الأجهزة أو إيقاف الخدمات.
+
+تعتمد هذه الهجمات على استغلال نقاط الضعف
+<br> في الشبكات أو الأجهزة المتصلة بها، وقد تستهدف الأفراد أو الشركات.
+<br><br>
+
+
+ أشهر أنواع هجمات الشبكات:
+<br><br>
+ 1. DoS / DDoS| حجب الخدمة:
+<ul>
+ <li> إرسال عدد كبير جدًا من الطلبات إلى السيرفر
+</li> 
+<li>الهدف: تعطيل الموقع أو الخدمة</li>
+<li>  في DDoS يكون الهجوم من عدة أجهزة
+</li>
+</ul>
+
+<br>
+ 2. Man-in-the-Middle (MITM)| هجوم الرجل في المنتصف  :
+<ul>
+<li>المهاجم يتوسط بين طرفين يتواصلان
+</li>
+
+<li>  يستطيع التجسس أو تعديل البيانات أثناء نقلها
+</li>
+</ul>
+<br>
+ 3. IP Spoofing | أنتحال عنوان
+
+<ul>
+
+    <li>  انتحال عنوان IP لجعل النظام يظن أن الطلب من مصدر موثوق
+</li>
+</ul>
+<br>
+
+ 4. Packet Sniffing| التنصت على الحزم
+<ul>
+    <li>  اعتراض وتحليل البيانات المرسلة عبر الشبكة
+</li>     
+
+
+<li>  يستخدم لسرقة معلومات غير مشفرة
+</li>
+</ul>
+
+<br>
+ 5. ARP Spoofing|  أنتحال بروتوكول تحويل العناوين
+<ul>
+    <li>  خداع الشبكة بربط عنوان MAC خاطئ مع IP
+</li>
+<li>  يسمح للمهاجم بالتجسس على البيانات داخل الشبكة
+</li>
+</ul>
+<br>
+
+ طرق الحماية: 
+
+<ul>
+    <li>  استخدام التشفير (HTTPS / VPN)
+</li>
+<li>  تحديث الأنظمة بشكل مستمر
+</li>
+<li>  استخدام جدران الحماية (Firewall) 
+</li>
+<li>   تفعيل أنظمة كشف التسلل (IDS/IPS)
+ </li>
+<li>  عدم الاتصال بشبكات Wi-Fi غير موثوقة <br>
+</li>
+<li>  استخدام كلمات مرور قوية وتغييرها بشكل دوري.
+</li>
+</ul>
+</section>
+<br>
+<a href="أنواع الهجمات.html" class="btn">انهاء</a>
+<br>
+
+</body>
+</html>

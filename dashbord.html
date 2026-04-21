@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>لوحة متابعة الهجمات السيبرانية لعام 2025</title>
+   <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="a.css">
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <style>
+    body {
+      font-family:Arial, Helvetica, sans-serif;
+      background: #0d1117;
+      color: white;
+      text-align: center;
+    }
+
+    body::before {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 290%;
+            background: url('https://www.transparenttextures.com/patterns/carbon-fibre.png');
+            opacity: 0.2;
+            z-index: -1;
+        }
+
+
+    h1 {
+      margin: 20px;
+      font-size:larger;
+    }
+
+    .cards {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin: 20px;
+      font-size: small;
+    }
+
+    .card {
+      background: #1a1f2c;
+      padding: 40px;
+      border-radius: 20px;
+      width: 150px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    }
+
+    .charts {
+      width: 90%;
+      margin: auto;
+    }
+
+    canvas {
+      margin-top: 30px;
+      background: #1a1f2c;
+      border-radius: 10px;
+      padding: 10px;
+    }
+  </style>
+      <link rel="icon" type="image" href="5999240298384526264_121.jpg"
+</head>
+
+<body>
+
+  <h1> لوحة متابعة الهجمات السيبرانية لعام 2025 </h1>
+
+  <!-- Cards -->
+  <div class="cards">
+    <div class="card">
+      <h3>📊 مجموع الهجمات</h3>
+      <p>1800</p>
+    </div>
+
+    <div class="card">
+      <h3>🏙 أعلى مدينة</h3>
+      <p>الرياض</p>
+    </div>
+
+    <div class="card">
+      <h3>🚨 أخطر هجوم</h3>
+      <p>الهندسة الاجتماعية</p>
+    </div>
+  </div>
+
+  <div class="charts">
+    <!-- Bar Chart -->
+    <canvas id="cityChart"></canvas>
+
+    <!-- Pie Chart -->
+    <canvas id="typeChart"></canvas>
+  </div>
+
+</body>
+
+<script>
+  const cityChart = new Chart(document.getElementById("cityChart"), {
+    type: "bar",
+    data: {
+      labels: ["الرياض","جدة","مكة","المدينة","الدمام","الخبر","أبها","تبوك","نجران","جازان"],
+      datasets: [{
+        label: " عدد الهجمات حسب المدن",
+        data: [405,345,220,200,285,210,150,130,100,170],
+        backgroundColor: "orange"
+      }]
+    }
+  });
+
+  const typeChart = new Chart(document.getElementById("typeChart"), {
+    type: "pie",
+    data: {
+      labels: ["الهندسة الاجتماعية","الشبكات","التطبيقات","كلمات المرور"],
+      datasets: [{
+        data: [605,440,545,625],
+        backgroundColor: ["green","blue","orange","red"]
+      }]
+    }
+  });
+</script>
+<br>
+<a href="أنواع الهجمات.html" class="btn">انهاء</a>
+<br>
+</body>
+</html>
